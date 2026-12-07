@@ -15,6 +15,8 @@
 5. 打开 `examples/prologue/prompts/` 或后续幕的 prompt 文件。
 6. 把 Reference stack 里的图片按顺序准备好。
 
+参考图不在本仓库。先从 `assets/reference-manifest.csv` 找到 `ref_id` 和 `file_name`，再由项目所有者提供或从外部资产库获取。
+
 ## 生成时
 
 ### 支持参考图的模型
@@ -47,7 +49,7 @@
 2. 检查底图是否出现不该出现的可读文字。
 3. 检查旧照片边框是否只出现在原来的世界。
 4. 检查人物脸、手、合同、手机和关键道具。
-5. 保存到对应 `examples/` 或后续幕目录。
+5. 保存到项目外部资产库；仓库只回写 prompt、catalog 和外部逻辑路径。
 6. 更新 catalog、图鉴或索引。
 7. 在 prompt 文件中记录实际尺寸和模型能力限制。
 8. 运行 `node scripts/check-assets.mjs`。

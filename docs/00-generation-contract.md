@@ -32,9 +32,9 @@
 
 ### 参考内容
 
-- `examples/prologue/`：序章九页关键帧、提示词和索引。
+- `examples/prologue/`：序章九页提示词和索引；图片在外部资产库。
 - `examples/present-world/`：现在的世界风格示例。
-- `assets/references/`：人物和双世界的参考图。
+- `assets/reference-manifest.csv`：人物和双世界参考图的逻辑 ID、外部文件名和用途。
 - `assets/screenshots/`：Demo 原页面截图。
 
 参考内容用于验证和理解协议，不作为不可修改的模板。若参考内容与核心规则冲突，以核心规则为准。
@@ -74,7 +74,7 @@
 - Reference stack；
 - 实际输出尺寸；
 - 生成状态；
-- 图片文件。
+- 外部资产路径或资产 ID。
 
 ## 模型无关原则
 

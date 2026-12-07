@@ -17,6 +17,7 @@
 
 - [ ] 每个已发布图片都有对应 prompt 文件。
 - [ ] Reference stack 顺序完整。
+- [ ] 图片二进制未提交到仓库，外部资产清单已记录。
 - [ ] catalog 与图片、prompt 路径一致。
 - [ ] `node scripts/check-assets.mjs` 通过。
 - [ ] 实际输出尺寸和是否达到 2 倍图已记录。

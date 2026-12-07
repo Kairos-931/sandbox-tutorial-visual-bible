@@ -1,0 +1,5 @@
+ref_id,file_name,role,availability,description
+STYLE-PAST-OLDPHOTO,past-world-old-photo.png,style,external,原来的世界旧照片实物基准；相纸边框、折角、褶痕和褪色冷灰
+STYLE-PRESENT-WARMFILM,present-world-warm-film.png,style,external,现在的世界暖雾中色胶片基准；无旧照片边框
+CHAR-JUAN-STANDARD,JUAN-standard.png,character,external,卷总标准形象照；45岁左右、长方脸、三七短发、炭灰西装黑衬衫
+CHAR-JUAN-SIGNING-ROOM,JUAN-signing-room.png,scene-reference,external,卷总在签约室的空间和人物参考；不复制构图

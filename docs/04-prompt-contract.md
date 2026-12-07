@@ -18,9 +18,10 @@ characters: []
 ratio: "16:9"
 target_size: "2560x1440"
 actual_size: "1672x941"
-image: ../keyframes/A0-1-1-old-photograph.png
+image: EXTERNAL://examples/prologue/keyframes/A0-1-1-old-photograph.png
 status: generated
-references: []
+references:
+  - STYLE-PAST-OLDPHOTO
 ---
 ```
 
@@ -29,7 +30,8 @@ references: []
 - `world`：`past`、`present` 或 `neutral`
 - `characters`：使用 `docs/03-characters.md` 的固定 ID
 - `status`：`planned`、`generated`、`review`、`approved`、`retired`
-- `references`：按输入顺序列出参考图相对路径
+- `image`：`EXTERNAL://` 开头表示图片不在仓库，只在外部资产库
+- `references`：按输入顺序列出 `assets/reference-manifest.csv` 中的 `ref_id`
 - `actual_size`：模型实际输出尺寸，不能省略
 
 ## 正文结构

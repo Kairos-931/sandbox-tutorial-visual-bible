@@ -1,6 +1,7 @@
 # 序章参考关键帧
 
-这里是参考案例中的电影关键帧，不是仓库核心资产，也不是 Demo 原页面截图。
+本目录不存放图片文件。参考关键帧由项目所有者在外部资产库提供。
 
-- 新图片按 `A{幕}-{页}-{镜头}-{内容}.png` 命名。
-- 每个图片必须在 `examples/prologue/catalog.csv` 中有索引，在 `examples/prologue/prompts/` 中有完整提示词。
+- 外部文件名与 `examples/prologue/catalog.csv` 中的 `EXTERNAL://` 逻辑路径对应。
+- 不要把 PNG、JPG、WebP 或其他图片二进制提交到这个公开仓库。
+- 提示词仍放在 `examples/prologue/prompts/`，用于复现和验收。
