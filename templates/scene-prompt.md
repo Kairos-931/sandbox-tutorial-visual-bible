@@ -9,7 +9,7 @@ characters: []
 ratio: "16:9"
 target_size: "2560x1440"
 actual_size: ""
-image: ../../assets/keyframes/prologue/替换为实际文件.png
+image: ../examples/prologue/keyframes/替换为实际文件.png
 status: planned
 references: []
 ---
@@ -18,7 +18,7 @@ references: []
 
 ## Reference stack
 
-1. `../../assets/references/style/past-world-old-photo.png`
+1. `../assets/references/style/past-world-old-photo.png`
 
 ## 完整提示词
 

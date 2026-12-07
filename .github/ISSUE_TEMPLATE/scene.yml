@@ -27,6 +27,15 @@ body:
         - 中立/系统界面
     validations:
       required: true
+  - type: dropdown
+    id: asset_kind
+    attributes:
+      label: 资产类型
+      options:
+        - 参考案例（examples）
+        - 正式生产资产（scenes）
+    validations:
+      required: true
   - type: textarea
     id: story
     attributes:

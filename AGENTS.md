@@ -2,6 +2,18 @@
 
 这是一个公开仓库。所有写入都必须假定会被外部成员阅读。
 
+项目定位是**一致性生成协议**，不是作品集或截图仓库。核心是让别人用同一套规则在其他模型、其他设备上生成同一套画面。
+
+## 核心、参考与生产资产
+
+- `docs/`：核心规则。包括生成协议、视觉圣经、编号、人物和提示词契约。
+- `examples/`：参考案例。序章九页关键帧和提示词属于这里，不是核心资产。
+- `scenes/`：正式生产资产。后续每一幕最终确认的提示词和关键帧放这里。
+- `assets/references/`：人物和双世界的参考图。
+- `templates/`：新画面模板。
+
+如果示例与核心规则冲突，以核心规则为准。
+
 ## 内容边界
 
 - 不提交账号、密钥、Cookie、内部测试报告、客户数据、产品源码或未公开经营数据。
@@ -10,11 +22,13 @@
 
 ## 权威来源顺序
 
-1. `content/script-v0.8.md`：剧情、人物、台词和经营数字。
-2. `docs/01-visual-bible.md`：双世界、色彩、镜头、输出和禁则。
-3. `docs/02-location-numbering.md`：画面编号、人物 ID 和沟通格式。
-4. `docs/03-characters.md`：人物视觉约束。
-5. `prompts/prologue/`：已确认的逐页提示词。
+1. `docs/00-generation-contract.md`：项目定位和一致性约束。
+2. `content/script-v0.8.md`：剧情、人物、台词和经营数字。
+3. `docs/01-visual-bible.md`：双世界、色彩、镜头、输出和禁则。
+4. `docs/02-location-numbering.md`：画面编号、人物 ID 和沟通格式。
+5. `docs/03-characters.md`：人物视觉约束。
+6. `docs/04-prompt-contract.md`：prompt 文件必须包含什么。
+7. `docs/05-model-agnostic-workflow.md`：跨模型生成流程。
 
 发生冲突时，先修规则文档，再改图片或提示词，不反过来。
 
@@ -23,12 +37,12 @@
 新增或修改一个画面时：
 
 1. 先确认画面编号和 Demo 页面。
-2. 更新或新增对应的 prompt 文件。
+2. 从 `templates/scene-prompt.md` 创建 prompt 文件。
 3. 按 Reference stack 使用参考图。
-4. 生成图片，保存到 `assets/keyframes/<act>/`。
-5. 更新 `catalog/`、`docs/05-prologue-gallery.md` 或后续幕图鉴。
+4. 生成图片。参考案例放 `examples/<act>/`，正式生产放 `scenes/<act>/`。
+5. 更新对应的 catalog 和 README/图鉴。
 6. 运行 `node scripts/check-assets.mjs`。
-7. 在提交说明中写清楚改动的是场景、人物还是视觉规则。
+7. 在提交说明中写清楚改动的是场景、人物、规则还是示例。
 
 ## 画面规则
 

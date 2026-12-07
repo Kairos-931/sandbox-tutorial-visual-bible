@@ -1,19 +1,24 @@
 # Contributing
 
+## 先理解定位
+
+这个仓库的核心是生成协议，不是作品集。提交一张新图前，先确认它是否能让别人复现同样的风格和人物。
+
 ## 提交前
 
 - 确认画面编号来自 `docs/02-location-numbering.md`。
 - 确认剧情来自 `content/script-v0.8.md`，不要用旧截图或旧版本数字覆盖剧本。
 - 确认没有把内部测试报告、账号、密钥、客户数据或产品代码带进来。
+- 参考案例放 `examples/`，正式生产资产放 `scenes/`，不要混在一起。
 
 ## 新增一个画面
 
-1. 从 `prompts/_template.md` 复制一份提示词文件。
+1. 从 `templates/scene-prompt.md` 复制一份提示词文件。
 2. 填入 Asset ID、幕、页面、世界、人物、参考图和目标文件。
 3. 按现有模板补全完整提示词。
 4. 生成图片，使用约定的文件名。
-5. 更新 `catalog/` 中对应的索引。
-6. 如果是已发布图鉴的一部分，同步更新 `docs/05-prologue-gallery.md` 或后续幕图鉴。
+5. 参考案例更新 `examples/prologue/catalog.csv` 或对应示例索引。
+6. 正式生产资产更新 `scenes/` 和对应 catalog/图鉴。
 7. 运行 `node scripts/check-assets.mjs`。
 8. 提交 Pull Request，并在描述中列出改动编号。
 
@@ -31,5 +36,6 @@
 - [ ] 原来的世界使用旧照片实物风格
 - [ ] 现在的世界没有旧照片边框
 - [ ] 底图没有不该出现的可读文字
+- [ ] 示例和正式生产资产没有混放
 - [ ] 图鉴和 catalog 已更新
 - [ ] `node scripts/check-assets.mjs` 通过

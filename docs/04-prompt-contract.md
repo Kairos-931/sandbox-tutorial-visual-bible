@@ -1,6 +1,8 @@
-# 提示词模板
+# 提示词契约
 
 每个画面一个 Markdown 文件，文件头使用固定字段，正文保存完整提示词。其他人生图时不需要读产品代码，只需要读这个文件。
+
+`examples/prologue/prompts/` 是参考案例，不是唯一模板。新的画面应复制 `templates/scene-prompt.md`，并遵守本契约。
 
 ## 文件头
 
@@ -16,7 +18,7 @@ characters: []
 ratio: "16:9"
 target_size: "2560x1440"
 actual_size: "1672x941"
-image: ../../assets/keyframes/prologue/A0-1-1-old-photograph.png
+image: ../keyframes/A0-1-1-old-photograph.png
 status: generated
 references: []
 ---
