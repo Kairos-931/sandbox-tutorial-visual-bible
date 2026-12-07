@@ -6,8 +6,8 @@ page: 0
 shot: 1
 world: past
 characters: []
-ratio: "16:9"
-target_size: "2560x1440"
+ratio: "2:1"
+target_size: "2560x1280"
 actual_size: ""
 image: EXTERNAL://examples/prologue/keyframes/替换为实际文件.png
 status: planned

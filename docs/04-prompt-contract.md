@@ -15,8 +15,8 @@ page: 1
 shot: 1
 world: past
 characters: []
-ratio: "16:9"
-target_size: "2560x1440"
+ratio: "2:1"
+target_size: "2560x1280"
 actual_size: "1672x941"
 image: EXTERNAL://examples/prologue/keyframes/A0-1-1-old-photograph.png
 status: generated
@@ -74,8 +74,8 @@ Characters: ...
 
 ## 生成要求
 
-- 横构图 `16:9`。
-- 目标规格 `2560×1440`；工具输出较小必须在 `actual_size` 记录。
+- 横构图 `2:1`。
+- 目标规格 `2560×1280`；工具输出较小必须在 `actual_size` 记录。
 - 底图不生成可读中文、金额、公司名或乱码。
 - 人物脸部、手部、合同、手机和关键道具必须可读。
 - 画面必须保留后期台词和 UI 的干净空间。
