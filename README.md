@@ -26,6 +26,7 @@
 | 提示词契约 | 每个 prompt 文件必须包含什么 | `docs/04-prompt-contract.md` |
 | 跨模型流程 | 任意生图工具的生成和验收步骤 | `docs/05-model-agnostic-workflow.md` |
 | 路线图 | 后续各幕的生产状态 | `docs/06-project-roadmap.md` |
+| 图片示例白名单 | 仓库内允许保留的少量示例图 | `examples/image-examples.csv` |
 
 ## 仓库结构
 
@@ -33,8 +34,8 @@
 docs/               核心规则和生成协议
 content/            权威剧本
 templates/          新画面模板
-assets/             外部资产清单和截图说明，不含图片二进制
-examples/           提示词参考案例，不承担唯一标准
+assets/             外部资产清单和截图说明，不含全量图片
+examples/           提示词和少量受控示例图，不承担唯一标准
 scenes/             正式生产资产，当前为空
 scripts/            资产校验脚本
 ```
@@ -48,16 +49,19 @@ scripts/            资产校验脚本
 - `assets/reference-manifest.csv`：参考图逻辑 ID 和外部文件名
 - `assets/screenshots/`：Demo 原页面截图说明，待补
 
-## 图片资产不在仓库里
+## 全量图片资产不在仓库里
 
-这个公开仓库不存放图片资产，包括：
+这个公开仓库不放全量图片资产，只保留少量受控示例：
 
-- 序章关键帧；
-- 人物参考图；
-- 双世界风格参考图；
-- Demo 原页面截图。
+- `A0-2-1`：原来的世界签约室示例；
+- `A2-3-1`：现在的世界推门示例。
+- `examples/characters/`：林晓、卷总的核心人物一致性示例。
 
-图片由项目所有者通过外部资产库提供。协作者按 `assets/reference-manifest.csv` 的 `file_name` 在本机挂载，生成结果也保存在外部资产库，不回传仓库。
+其余序章关键帧、人物参考图、双世界风格参考图和 Demo 原页面截图由项目所有者通过外部资产库提供。协作者按 `assets/reference-manifest.csv` 的 `file_name` 在本机挂载，生成结果也保存在外部资产库，不回传仓库。
+
+![A0-2-1 原来的世界示例](examples/prologue/keyframes/A0-2-1-old-photograph.png)
+
+![A2-3-1 现在的世界示例](examples/present-world/A2-3-1.png)
 
 ## 如何用这个仓库生图
 

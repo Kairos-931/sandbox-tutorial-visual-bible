@@ -1,6 +1,6 @@
 id,act,page,title,world,characters,image,prompt,status
 A0-1-1,prologue,1,¥1 封面,past,,EXTERNAL://examples/prologue/keyframes/A0-1-1-old-photograph.png,examples/prologue/prompts/A0-1-1.md,generated
-A0-2-1,prologue,2,签约室推收购协议,past,JUAN|LINXIAO,EXTERNAL://examples/prologue/keyframes/A0-2-1-old-photograph.png,examples/prologue/prompts/A0-2-1.md,generated
+A0-2-1,prologue,2,签约室推收购协议,past,JUAN|LINXIAO,EXAMPLE://examples/prologue/keyframes/A0-2-1-old-photograph.png,examples/prologue/prompts/A0-2-1.md,generated
 A0-3-1,prologue,3,贷款到账与租办公室,past,LINXIAO,EXTERNAL://examples/prologue/keyframes/A0-3-1-old-photograph.png,examples/prologue/prompts/A0-3-1.md,generated
 A0-4-1,prologue,4,卷王广告压制,past,LINXIAO|JUAN,EXTERNAL://examples/prologue/keyframes/A0-4-1-old-photograph.png,examples/prologue/prompts/A0-4-1.md,generated
 A0-5-1,prologue,5,六周失败时间线,past,,EXTERNAL://examples/prologue/keyframes/A0-5-1-old-photograph-timeline.png,examples/prologue/prompts/A0-5-1.md,generated

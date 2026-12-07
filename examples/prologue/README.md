@@ -2,14 +2,14 @@
 
 这是生成协议的参考案例，不是仓库核心资产，也不是唯一正确的画面。
 
-图片资产不在这个公开仓库里。对应关键帧、人物参考和风格参考由项目所有者通过外部资产库提供，文件名见 `assets/reference-manifest.csv`。
+全量图片资产不在这个公开仓库里。仓库只保留少量受控示例；本页只有 `A0-2-1` 作为原来的世界示例放在仓库内，其余关键帧、人物参考和风格参考都由项目所有者通过外部资产库提供。
 
 ## 画面清单
 
 | 编号 | 画面 | 参考提示词 | 外部图片逻辑路径 |
 |---|---|---|---|
 | A0-1-1 | ¥1 封面 | `prompts/A0-1-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-1-1-old-photograph.png` |
-| A0-2-1 | 签约室推收购协议 | `prompts/A0-2-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-2-1-old-photograph.png` |
+| A0-2-1 | 签约室推收购协议 | `prompts/A0-2-1.md` | `EXAMPLE://examples/prologue/keyframes/A0-2-1-old-photograph.png` |
 | A0-3-1 | 贷款到账与租办公室 | `prompts/A0-3-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-3-1-old-photograph.png` |
 | A0-4-1 | 卷王广告压制 | `prompts/A0-4-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-4-1-old-photograph.png` |
 | A0-5-1 | 六周失败时间线 | `prompts/A0-5-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-5-1-old-photograph-timeline.png` |
@@ -17,6 +17,10 @@
 | A0-7-1 | 摘牌与卷总朋友圈 | `prompts/A0-7-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-7-1-old-photograph-signboard.png` |
 | A0-8-1 | 天台裂缝 | `prompts/A0-8-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-8-1-old-photograph-sky-crack.png` |
 | A0-9-1 | 被裂缝吸走 | `prompts/A0-9-1.md` | `EXTERNAL://examples/prologue/keyframes/A0-9-1-old-photograph-sucked-away.png` |
+
+## 仓内示例
+
+![A0-2-1](keyframes/A0-2-1-old-photograph.png)
 
 ## 用途
 

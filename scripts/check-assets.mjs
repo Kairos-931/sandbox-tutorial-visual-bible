@@ -23,6 +23,18 @@ function readManifestIds() {
   );
 }
 
+function readExampleImages() {
+  const file = path.join(root, 'examples', 'image-examples.csv');
+  const lines = fs.readFileSync(file, 'utf8').trim().split(/\r?\n/);
+  const header = lines.shift().split(',');
+  const idx = Object.fromEntries(header.map((name, i) => [name, i]));
+  return new Set(
+    lines
+      .filter((line) => line.trim())
+      .map((line) => line.split(',')[idx.path])
+  );
+}
+
 function readFrontMatter(file) {
   const text = fs.readFileSync(file, 'utf8');
   const match = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -49,6 +61,7 @@ function findBinaryImages(dir) {
 }
 
 const manifestIds = readManifestIds();
+const exampleImages = readExampleImages();
 
 const catalogPath = path.join(root, 'examples', 'prologue', 'catalog.csv');
 const lines = fs.readFileSync(catalogPath, 'utf8').trim().split(/\r?\n/);
@@ -63,8 +76,16 @@ for (const line of lines) {
   const promptPath = path.join(root, row.prompt);
   if (!exists(promptPath)) errors.push(`${row.id}: missing prompt -> ${row.prompt}`);
 
-  if (!row.image.startsWith('EXTERNAL://')) {
-    errors.push(`${row.id}: catalog image must use EXTERNAL:// with no binary asset in repo`);
+  if (row.image.startsWith('EXAMPLE://')) {
+    const pathInRepo = row.image.slice('EXAMPLE://'.length);
+    if (!exampleImages.has(pathInRepo)) {
+      errors.push(`${row.id}: EXAMPLE image is not in examples/image-examples.csv -> ${pathInRepo}`);
+    }
+    if (!exists(path.join(root, pathInRepo))) {
+      errors.push(`${row.id}: missing EXAMPLE image -> ${pathInRepo}`);
+    }
+  } else if (!row.image.startsWith('EXTERNAL://')) {
+    errors.push(`${row.id}: catalog image must use EXAMPLE:// or EXTERNAL://`);
   }
 
   if (!row.id.match(/^A\d+-\d+-\d+$/)) {
@@ -84,8 +105,16 @@ for (const file of collectPromptFiles(path.join(root, 'examples'))) {
   if (!id) errors.push(`${path.relative(root, file)}: missing id`);
 
   const image = frontMatter.match(/^image:\s*(.+)$/m)?.[1]?.trim();
-  if (image && !image.startsWith('EXTERNAL://')) {
-    errors.push(`${path.relative(root, file)}: image must use EXTERNAL://`);
+  if (image?.startsWith('EXAMPLE://')) {
+    const pathInRepo = image.slice('EXAMPLE://'.length);
+    if (!exampleImages.has(pathInRepo)) {
+      errors.push(`${path.relative(root, file)}: EXAMPLE image is not in examples/image-examples.csv -> ${pathInRepo}`);
+    }
+    if (!exists(path.join(root, pathInRepo))) {
+      errors.push(`${path.relative(root, file)}: missing EXAMPLE image -> ${pathInRepo}`);
+    }
+  } else if (image && !image.startsWith('EXTERNAL://')) {
+    errors.push(`${path.relative(root, file)}: image must use EXAMPLE:// or EXTERNAL://`);
   }
 
   const refsBlock = frontMatter.match(/^references:\s*\r?\n((?:\s+- .+\r?\n?)*)/m)?.[1] ?? '';
@@ -99,7 +128,16 @@ for (const file of collectPromptFiles(path.join(root, 'examples'))) {
 
 const binaries = findBinaryImages(root).filter((file) => !file.includes(`${path.sep}.git${path.sep}`));
 for (const file of binaries) {
-  errors.push(`${path.relative(root, file)}: binary image is not allowed in this repository`);
+  const relative = path.relative(root, file).replaceAll('\\', '/');
+  if (!exampleImages.has(relative)) {
+    errors.push(`${relative}: binary image is not in examples/image-examples.csv`);
+  }
+}
+
+for (const examplePath of exampleImages) {
+  if (!exists(path.join(root, examplePath))) {
+    errors.push(`examples/image-examples.csv: missing file -> ${examplePath}`);
+  }
 }
 
 if (errors.length) {
@@ -108,4 +146,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Asset check passed: ${catalogRows} catalog rows, ${promptFiles} prompt files, external references valid, no images in repo.`);
+console.log(`Asset check passed: ${catalogRows} catalog rows, ${promptFiles} prompt files, external references valid, only approved example images in repo.`);

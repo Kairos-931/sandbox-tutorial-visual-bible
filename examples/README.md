@@ -13,6 +13,7 @@
 
 - `prologue/`：序章九页关键帧、提示词和 catalog
 - `present-world/A2-3-1.md`：现在的世界风格示例
+- `characters/`：少量核心人物一致性示例，不是完整人物资产库
 
 ## 修改原则
 

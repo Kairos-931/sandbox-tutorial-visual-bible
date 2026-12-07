@@ -32,8 +32,9 @@
 
 ### 参考内容
 
-- `examples/prologue/`：序章九页提示词和索引；图片在外部资产库。
-- `examples/present-world/`：现在的世界风格示例。
+- `examples/prologue/`：序章九页提示词和索引；只保留 `A0-2-1` 作为仓内示例，其他图片在外部资产库。
+- `examples/present-world/`：现在的世界风格示例；`A2-3-1` 可放在仓内。
+- `examples/characters/`：林晓、卷总的核心人物一致性示例；其余人物标准照在外部。
 - `assets/reference-manifest.csv`：人物和双世界参考图的逻辑 ID、外部文件名和用途。
 - `assets/screenshots/`：Demo 原页面截图。
 
