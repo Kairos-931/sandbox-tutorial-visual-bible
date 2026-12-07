@@ -31,6 +31,16 @@ ratio: "2:1"
 - 现在的世界：冷蓝灰清晨、空气干净、光线有方向；不要豪华总部和重生特效。
 - 林晓固定为 25 岁女性，长黑发中分，炭灰外衬衫、白 T 恤、卡其阔腿裤、白鞋、黑表、小银耳钉。
 
+### 1.1 原来的世界统一载体（强制）
+
+所有 `past` 页面最终都必须是一张**旧照片实物**，不是普通电影截图。基础 prompt 之后统一追加：
+
+```text
+Present the entire frame as a physical old photograph lying on a dark surface: worn warm-white photo-paper border with slightly rounded corners, one soft crease and two fine hairline folds, visible paper fiber and faded cool-gray color, a thin shadow under the paper edge. The photograph is the whole 2:1 image; do not add a second frame inside it. Keep the physical wear subtle so faces and key props stay readable.
+```
+
+边框和纸纹不能压过人物脸部、合同、手机等关键信息；顶部和底部仍遵守安全区规则。
+
 ## 2. 十五页总表
 
 | 页 | Demo key | 页面类型 | 这一页的主要表达 | 图像层 |
@@ -73,7 +83,7 @@ Top-down cinematic still of a crumpled A4 acquisition contract on a dark wooden 
 
 **作用**：不是谈判，是宣判。主动权完全在卷总手里。
 
-**画面**：普通中国教育公司的签约室，浅木长桌、百叶窗、黑皮椅、一盆绿植。卷总坐在远端，身体后靠，头微抬，转着笔，不笑。林晓只在左前景出现肩部、侧脸和握笔的手。
+**画面**：普通中国教育公司的签约室，浅木长桌、百叶窗、黑皮椅、一盆绿植。卷总坐在远端，身体后靠，头微抬，转着笔，不笑。林晓只在左下前景出现肩部和握笔的手，头部不入画，避免占用左上世界线徽章区。
 
 **构图**：50mm 过肩中景，卷总在中上偏右；桌面中央留空，给 DOM 合同卡；林晓前景轻微虚化。
 
@@ -237,6 +247,22 @@ Wide 2:1 cinematic still inside an empty newly rented office in the present worl
 2. 再出 04 信息流、07 朋友圈、09 被吸走，确认旧世界连续性。
 3. 再出 11 出租屋、13 空办公室，确认新世界。
 4. 最后出 01 封面；它只负责气质，不承担人物一致性。
+
+### 5.1 已生成锚点（2026-12-07）
+
+工具实际输出 `1774×887`（严格 2:1），正式交付按 `2560×1280` 统一放大或重出。
+
+| 页 | 文件 | 用途 |
+|---|---|---|
+| 01 `cover` | `examples/prologue/keyframes-v2/A0-1-1-cover.png` | 空白收购协议，承担标题和 `¥1` 叠加 |
+| 02 `deal1` | `examples/prologue/keyframes-v2/A0-2-1-deal1.png` | 锁定签约室、卷总表演、林晓前景只露肩手 |
+| 03 `origin` | `examples/prologue/keyframes-v2/A0-3-1-origin.png` | 锁定女性林晓、旧照片边框、右侧银行通知留白 |
+| 04 `rivalAds` | `examples/prologue/keyframes-v2/A0-4-1-rival-ads.png` | 夜间办公室，手机屏幕留白给信息流 |
+| 07 `moment0` | `examples/prologue/keyframes-v2/A0-7-1-moment0.png` | 摘牌与工人离场，右侧留朋友圈卡片区 |
+| 08 `crack` | `examples/prologue/keyframes-v2/A0-8-1-crack.png` | 锁定天台尺度、裂缝质感和顶部徽章留白 |
+| 09 `pull` | `examples/prologue/keyframes-v2/A0-9-1-pull.png` | 被光门强行拉起，人物惊恐而非升华 |
+| 11 `rebirth` | `examples/prologue/keyframes-v2/A0-11-1-rebirth.png` | 出租屋醒来，右上留给盘盘 |
+| 13 `newco` | `examples/prologue/keyframes-v2/A0-13-1-newco.png` | 空办公室，作为结尾钩子的可复用底图 |
 
 ## 6. 验收
 

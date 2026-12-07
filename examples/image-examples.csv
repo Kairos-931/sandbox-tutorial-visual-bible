@@ -1,5 +1,14 @@
 path,kind,status,note
 examples/prologue/keyframes/A0-2-1-old-photograph.png,prologue-example,approved,原来的世界签约室示例
+examples/prologue/keyframes-v2/A0-2-1-deal1.png,prologue-example,approved,v2 序章签约室锚点；2:1 旧照片实物；女性林晓
+examples/prologue/keyframes-v2/A0-3-1-origin.png,prologue-example,approved,v2 序章办公室起点锚点；2:1 旧照片实物
+examples/prologue/keyframes-v2/A0-8-1-crack.png,prologue-example,approved,v2 序章天台裂缝锚点；2:1 旧照片实物
+examples/prologue/keyframes-v2/A0-1-1-cover.png,prologue-example,approved,v2 序章封面；空白收购协议旧照片
+examples/prologue/keyframes-v2/A0-4-1-rival-ads.png,prologue-example,approved,v2 序章信息流压迫；手机屏幕留白
+examples/prologue/keyframes-v2/A0-7-1-moment0.png,prologue-example,approved,v2 序章摘牌；右侧留社交卡叠加区
+examples/prologue/keyframes-v2/A0-9-1-pull.png,prologue-example,approved,v2 序章被裂缝吸走
+examples/prologue/keyframes-v2/A0-11-1-rebirth.png,present-world-example,approved,v2 序章出租屋醒来；右上留给盘盘
+examples/prologue/keyframes-v2/A0-13-1-newco.png,present-world-example,approved,v2 序章空办公室；无人物
 examples/present-world/A2-3-1.png,present-world-example,approved,现在的世界推门示例
 examples/characters/LINXIAO-standard.png,character-standard,approved,林晓唯一主角母版；25岁中国女性创始人
 examples/characters/LINXIAO-reference-portrait.png,character-reference,approved,林晓干净单人半身参考；生图首张人物参考
