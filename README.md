@@ -27,6 +27,7 @@
 | 跨模型流程 | 任意生图工具的生成和验收步骤 | `docs/05-model-agnostic-workflow.md` |
 | 路线图 | 后续各幕的生产状态 | `docs/06-project-roadmap.md` |
 | 图片示例白名单 | 仓库内允许保留的少量示例图 | `examples/image-examples.csv` |
+| 历史分镜 | 旧版序章的叙事、动作、镜头和动效参考 | `references/storyboard/prologue-v1.md` |
 
 ## 仓库结构
 
@@ -37,6 +38,7 @@ templates/          新画面模板
 assets/             外部资产清单和截图说明，不含全量图片
 examples/           提示词和少量受控示例图，不承担唯一标准
 scenes/             正式生产资产，当前为空
+references/         历史分镜和叙事参考，不是 prompt 来源
 scripts/            资产校验脚本
 ```
 

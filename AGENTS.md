@@ -31,6 +31,7 @@
 5. `docs/03-characters.md`：人物视觉约束。
 6. `docs/04-prompt-contract.md`：prompt 文件必须包含什么。
 7. `docs/05-model-agnostic-workflow.md`：跨模型生成流程。
+8. `references/storyboard/`：历史分镜参考，只提供叙事和镜头，不提供 prompt 或视觉参数。
 
 发生冲突时，先修规则文档，再改图片或提示词，不反过来。
 

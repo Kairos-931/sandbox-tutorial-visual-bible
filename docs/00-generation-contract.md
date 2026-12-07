@@ -37,6 +37,7 @@
 - `examples/characters/`：林晓、卷总的核心人物一致性示例；其余人物标准照在外部。
 - `assets/reference-manifest.csv`：人物和双世界参考图的逻辑 ID、外部文件名和用途。
 - `assets/screenshots/`：Demo 原页面截图。
+- `references/storyboard/`：历史分镜参考；只保留叙事和镜头，不保留旧 prompt。
 
 参考内容用于验证和理解协议，不作为不可修改的模板。若参考内容与核心规则冲突，以核心规则为准。
 
