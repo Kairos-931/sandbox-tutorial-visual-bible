@@ -1,0 +1,48 @@
+name: 新增或修改画面
+description: 为一个新手教学页面建立可复现的画面资产
+title: "[Scene] A0-x-x "
+labels: ["scene"]
+body:
+  - type: input
+    id: asset_id
+    attributes:
+      label: 画面编号
+      placeholder: A0-2-1
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Demo 页面
+      placeholder: 序章第 2 页 · 签约室
+    validations:
+      required: true
+  - type: dropdown
+    id: world
+    attributes:
+      label: 世界
+      options:
+        - 原来的世界
+        - 现在的世界
+        - 中立/系统界面
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: 剧情任务
+      description: 这一页为什么存在，玩家应该记住什么
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考图
+      description: 按 Reference stack 顺序列出人物、风格或场景参考
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准
+      description: 人物、动作、构图、UI 留白和禁则
+    validations:
+      required: true

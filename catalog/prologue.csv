@@ -1,0 +1,10 @@
+id,act,page,title,world,characters,image,prompt,status
+A0-1-1,prologue,1,¥1 封面,past,,assets/keyframes/prologue/A0-1-1-old-photograph.png,prompts/prologue/A0-1-1.md,generated
+A0-2-1,prologue,2,签约室推收购协议,past,JUAN|LINXIAO,assets/keyframes/prologue/A0-2-1-old-photograph.png,prompts/prologue/A0-2-1.md,generated
+A0-3-1,prologue,3,贷款到账与租办公室,past,LINXIAO,assets/keyframes/prologue/A0-3-1-old-photograph.png,prompts/prologue/A0-3-1.md,generated
+A0-4-1,prologue,4,卷王广告压制,past,LINXIAO|JUAN,assets/keyframes/prologue/A0-4-1-old-photograph.png,prompts/prologue/A0-4-1.md,generated
+A0-5-1,prologue,5,六周失败时间线,past,,assets/keyframes/prologue/A0-5-1-old-photograph-timeline.png,prompts/prologue/A0-5-1.md,generated
+A0-6-1,prologue,6,第3周亏损结算,past,LINXIAO,assets/keyframes/prologue/A0-6-1-old-photograph-settlement.png,prompts/prologue/A0-6-1.md,generated
+A0-7-1,prologue,7,摘牌与卷总朋友圈,past,LINXIAO|JUAN,assets/keyframes/prologue/A0-7-1-old-photograph-signboard.png,prompts/prologue/A0-7-1.md,generated
+A0-8-1,prologue,8,天台裂缝,past,LINXIAO,assets/keyframes/prologue/A0-8-1-old-photograph-sky-crack.png,prompts/prologue/A0-8-1.md,generated
+A0-9-1,prologue,9,被裂缝吸走,past,LINXIAO,assets/keyframes/prologue/A0-9-1-old-photograph-sucked-away.png,prompts/prologue/A0-9-1.md,generated
