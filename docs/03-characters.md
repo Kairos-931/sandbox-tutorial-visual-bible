@@ -12,9 +12,9 @@
 
 | 人物 | ID | 视觉锚点 | 参考状态 |
 |---|---|---|---|
-| 林晓 | `LINXIAO` | 中国男性，短而略乱的黑色头发，瘦长脸，深色日常创业者夹克；原来的世界有干劲但只相信课程，现在的世界更愿意倾听、姿态更开放 | 仓内暂用示例：`examples/characters/LINXIAO-example.png`；正式标准照待补 |
+| 林晓 | `LINXIAO` | 25 岁中国女性，在线教育创业公司创始人；自然精致的鹅蛋脸，清澈有神的眼睛，长而自然的黑发至胸前、中分微层次；炭灰休闲外衬衫、白色圆领 T 恤、卡其阔腿裤、白色休闲鞋、黑色手表、小银耳钉；温暖、聪明、踏实、真诚、安静坚定 | 完整设定板：`examples/characters/LINXIAO-standard.png`；生图首图：`examples/characters/LINXIAO-reference-portrait.png` |
 | 卷总 | `JUAN` | 中国男性，42–45 岁，教育培训行业连续创业者；长方脸，三七分短发，炭灰西装、黑衬衫、银表；客气但审视，不做礼貌微笑，不做夸张邪笑 | 仓内核心示例：`examples/characters/JUAN-standard.png`、`JUAN-signing-room.png` |
-| 盘盘 | `PANPAN` | 系统精灵；具体形态待确认。可以有非人形系统感，但不能变成通用萌宠或赛博吉祥物 | 视觉定义待产品确认 |
+| 盘盘 | `PANPAN` | 系统精灵；烟灰玻璃球体 + 土星环式薄平面黄铜刻度环，环内缘与球面相切、零厚度；两个横向胶囊形光孔眼睛，无嘴无四肢 | 示例待补（结构已定，见下文） |
 | 签单女王 | `ACE` | 约 42 岁中国女性，前 TOP 销售，剪裁利落的浅色或暖灰西装，发型干净，姿态自信；靠能力赢得尊重，不靠夸张强势 | 标准照待补 |
 | 暖宝 | `NUANBAO` | 销售 L3，亲和、稳重，擅长客情维护；真实、有生活感，不做甜妹或客服模板 | 标准照待补 |
 | 投流哥 | `TOULIU` | 市场 L3，务实、懂数字，关注单价、承接和现金；普通职业男性气质，不做技术宅刻板印象 | 标准照待补 |
@@ -24,6 +24,42 @@
 | 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 标准照待补 |
 | 接盘侠 | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 标准照待补 |
 | 外援 | `WAIYUAN` | 销售 L3，来自卷王教育，熟悉卷总打法，能力被低估；不做反派化处理 | 标准照待补 |
+
+## 林晓（LINXIAO）
+
+### 唯一标准
+
+主角是 **25 岁中国女性**，不是男性，不是中性化短发形象。所有旧提示词中的“中国男性、瘦长脸、短而略乱的黑色头发、深色日常创业者夹克”全部作废。
+
+### 身份
+
+- 年龄：24–30 岁，默认 25 岁。
+- 身份：在线教育创业公司创始人，缺乏成熟商业经验。
+- 外在目标：重新建立自己的教育公司，改变原来的经营策略，最终让公司净值超过卷王教育。
+- 底层信念：好课程才是教育公司的根本；真正有价值的产品、值得信任的团队和长期客户关系，才是公司能持续发展的基础。
+- 真正弱点：把专业能力误认为经营能力，缺乏成本意识、市场意识和数据分析能力；习惯自己承担所有事，不善于授权；面对卷总低价竞争时容易焦虑，甚至跟着降价。
+- 人物底线：不靠虚假宣传成交，不为了短期利润牺牲课程质量和家长信任，不把员工简单当作可替换的产能。她不是不懂竞争的理想主义者，随着成长会主动争夺人才、市场和客户，也会做出果断的商业决策。
+
+### 固定视觉锚点
+
+- 自然精致的鹅蛋脸，五官柔和但清晰，真实肤色与皮肤质感。
+- 长而自然的黑发，至胸前长度，中分、微层次、轻盈柔和。
+- 炭灰休闲外衬衫、白色圆领 T 恤、卡其阔腿裤、白色休闲鞋。
+- 黑色手表、小银耳钉，整体克制、不浮夸。
+- 气质温暖、聪明、踏实、真诚、安静坚定；像真实创业中的普通人，不像广告 CEO 或时尚模特。
+- 默认表情：自然微笑、专注思考、认真工作、遇到挑战时的压力、取得进展后的松弛、学习中的好奇、坚定。
+
+### 标准提示词
+
+```text
+LINXIAO, a 25-year-old young Chinese female founder, realistic cinematic portrait, ordinary but hardworking entrepreneur, approachable and resilient, natural refined oval face, clear expressive eyes, realistic fair skin texture, soft and gentle facial features, long natural black hair reaching chest length, slightly layered, center-parted with airy softness, consistent facial identity.
+She wears a charcoal-gray casual overshirt, plain white crew-neck T-shirt, khaki wide-leg trousers, white casual sneakers, a simple black wristwatch, and subtle small silver earrings.
+Her overall temperament is warm, intelligent, grounded, sincere, thoughtful, and quietly determined. She looks like a real startup founder learning through practice, not a glamorous CEO or fashion model.
+Default expressions include natural smile, focused thinking, serious working, mild stress under challenge, quiet relief after progress, curiosity while learning, and calm determination.
+Style should be realistic, cinematic, life-like, clean, natural, and understated. Maintain visual consistency across all scenes.
+Preserve the same face, age, hairstyle, outfit identity, and gentle growth-oriented personality.
+She represents growth, entrepreneurship, learning, and persistence — an ordinary young woman trying hard to turn ideas into reality.
+```
 
 ## 林晓的两个世界
 
@@ -75,6 +111,55 @@
 - 他说的每句话都应该像已经算过：先给方案，再给价格，让你觉得是自己选的。
 - 他不提高音量、不骂人；侮辱用陈述句完成。
 - 他不理解“留下来的人”为什么值钱，这必须是他每次判断失误的同一个根。
+
+## 盘盘
+
+盘盘是一个**坏掉的操盘仪表**，不是通用 AI 助手球，也不是萌宠。
+
+**形体**
+
+- 直径约 14 厘米的悬浮球体，烟灰色半透明玻璃，内部一团克制的暖白体积光。
+- 正面两个横向胶囊形光孔作为眼睛；没有嘴、没有四肢、没有人形轮廓。
+
+**环（核心识别）**
+
+- 一圈细黄铜环，像土星环：**极薄的平面圆环片，零厚度**，没有外圆柱壁。
+- 环的内孔半径等于球体在该高度的半径，内缘与球面完全相切、直接没入球面，没有缝隙。
+- 环宽约为球径的 5–7%：14 厘米球体对应环宽约 0.8–1 厘米。
+- 刻度刻在环的上表面，不在侧壁上；环上保留一个小缺口。
+- 环面接近水平，前缘只抬高约 10–15 度，呈很扁的横椭圆；不做大角度倾斜、不竖立、不侧倾。
+
+**颜色状态**
+
+- 冷白：系统态，默认。
+- 暖黄铜：伙伴态，第一次明显出现于第七幕。
+- 琥珀：预警、超载。
+- 暗红：破产、失败。
+- 熄光：沉默；环仍在，但停转。
+
+**环姿态的两个状态**
+
+- 横环：系统态。环面水平、前缘抬 10–15°，用于待机、报数、结算。
+- 斜环：情绪态。环面绕前后轴侧倾 15–25°、左高右低，用于对话、迟疑、认可、沉默。
+
+**状态组合**
+
+| 状态 | 环 | 颜色 | 用途 |
+|---|---|---|---|
+| 待机 | 横环 | 青蓝 | 默认、报数、系统提示 |
+| 对话 | 斜环 | 青蓝 | 底部对白头像、讲解 |
+| 成长 | 横环 | 青绿 | 升级、培训、解锁 |
+| 认可 | 横环 | 暖黄铜 | 第七幕第一次真心认可 |
+| 伙伴 | 斜环 | 暖黄铜 | 第五至七幕的日常陪伴 |
+| 预警 | 斜环 | 琥珀 | 超载、现金告急 |
+| 失败 | 横环 | 暗红 | 破产、坏结局 |
+| 沉默 | 斜环 | 灰白熄光 | 第九幕幕尾 |
+
+**禁止**
+
+- 不要圆柱环、金属箍、宽盘沿、浅碗、托盘、内凹盘面。
+- 不要竖立光环、行星感特效、霓虹、全息、能量粒子。
+- 不要四肢、嘴巴、人脸、通用 AI 助手球。
 
 ## 新增人物标准照
 

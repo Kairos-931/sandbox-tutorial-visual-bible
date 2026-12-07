@@ -57,7 +57,7 @@ scripts/            资产校验脚本
 
 - `A0-2-1`：原来的世界签约室示例；
 - `A2-3-1`：现在的世界推门示例。
-- `examples/characters/`：林晓、卷总的核心人物一致性示例。
+- `examples/characters/`：林晓、卷总的核心人物一致性示例；林晓以 `LINXIAO-standard.png` 为唯一主角母版。
 
 其余序章关键帧、人物参考图、双世界风格参考图和 Demo 原页面截图由项目所有者通过外部资产库提供。协作者按 `assets/reference-manifest.csv` 的 `file_name` 在本机挂载，生成结果也保存在外部资产库，不回传仓库。
 
