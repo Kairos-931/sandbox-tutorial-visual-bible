@@ -2,5 +2,5 @@ ref_id,file_name,role,availability,description
 STYLE-PAST-OLDPHOTO,past-world-old-photo.png,style,external,原来的世界旧照片实物基准；相纸边框、折角、褶痕和褪色冷灰
 STYLE-PRESENT-WARMFILM,present-world-warm-film.png,style,external,现在的世界暖雾中色胶片基准；无旧照片边框
 CHAR-LINXIAO-EXAMPLE,LINXIAO-example.png,character,example-in-repo,林晓原来的世界人物状态参考；暂用 A0-3-1，后续替换为正式标准照
-CHAR-JUAN-STANDARD,JUAN-standard.png,character,example-in-repo,卷总标准形象照；45岁左右、长方脸、三七短发、炭灰西装黑衬衫
+CHAR-JUAN-STANDARD,JUAN-standard.png,character,example-in-repo,卷总标准形象照暂定版；正常中年发福（基础版加胖1/8）；长方脸、三七短发、炭灰西装黑衬衫、银表
 CHAR-JUAN-SIGNING-ROOM,JUAN-signing-room.png,scene-reference,example-in-repo,卷总在签约室的空间和人物参考；不复制构图
