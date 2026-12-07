@@ -252,9 +252,13 @@ Wide 2:1 cinematic still inside an empty newly rented office in the present worl
 
 工具实际输出 `1774×887`（严格 2:1），正式交付按 `2560×1280` 统一放大或重出。
 
+例外：`A0-1-1` 按用户确认为历史已认可版本，直接沿用原图，不再重生成；该图为 `1672×941`（16:9），展示时只做安全区裁切，不重画。
+
+待重做：`A0-2-1` 的卷总形象不符合当前设定，用户明确本轮先不重构，保持现状待后续统一处理。
+
 | 页 | 文件 | 用途 |
 |---|---|---|
-| 01 `cover` | `examples/prologue/keyframes-v2/A0-1-1-cover.png` | 空白收购协议，承担标题和 `¥1` 叠加 |
+| 01 `cover` | `examples/prologue/keyframes-v2/A0-1-1-cover.png` | 沿用历史已认可封面：收购合同 + `¥1` + 底部文案；1672×941 旧画幅，展示时按安全区裁切 |
 | 02 `deal1` | `examples/prologue/keyframes-v2/A0-2-1-deal1.png` | 锁定签约室、卷总表演、林晓前景只露肩手 |
 | 03 `origin` | `examples/prologue/keyframes-v2/A0-3-1-origin.png` | 锁定女性林晓、旧照片边框、右侧银行通知留白 |
 | 04 `rivalAds` | `examples/prologue/keyframes-v2/A0-4-1-rival-ads.png` | 夜间办公室，手机屏幕留白给信息流 |
