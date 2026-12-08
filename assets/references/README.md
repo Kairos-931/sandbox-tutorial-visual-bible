@@ -17,5 +17,6 @@
 - `CHAR-LINXIAO-PORTRAIT`
 - `CHAR-JUAN-STANDARD`
 - `CHAR-JUAN-SIGNING-ROOM`
+- `CHAR-BD-PORTRAIT`（饭局哥已确认定妆，外部参考图）
 
 其他人物标准照待补。新增人物先更新 `docs/03-characters.md` 和 `assets/reference-manifest.csv`，再把图片放到外部资产库，不要把图片提交到本仓库。

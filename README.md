@@ -22,7 +22,7 @@
 | 剧本 | 剧情、人物、台词和经营数字 | `content/script-v0.8.md` |
 | 视觉圣经 | 双世界、色彩、镜头、输出和禁则 | `docs/01-visual-bible.md` |
 | 编号规则 | 幕、页、镜头和人物固定 ID | `docs/02-location-numbering.md` |
-| 人物视觉 | 人物身份、固定锚点和参考状态 | `docs/03-characters.md` |
+| 人物视觉 | 人物身份、固定锚点、已确认定妆 Prompt 和参考图 | [人物视觉圣经](docs/03-characters.md) |
 | 提示词契约 | 每个 prompt 文件必须包含什么 | `docs/04-prompt-contract.md` |
 | 跨模型流程 | 任意生图工具的生成和验收步骤 | `docs/05-model-agnostic-workflow.md` |
 | 路线图 | 后续各幕的生产状态 | `docs/06-project-roadmap.md` |
@@ -92,7 +92,7 @@ scripts/            资产校验脚本
 |---|---|
 | 生成协议 | 已建立 |
 | 视觉圣经 | 已建立 |
-| 人物视觉约束 | 已建立，人物标准照待补 |
+| 人物视觉约束 | 林晓、饭局哥定妆已确认；卷总参考暂用，其他角色待确认 |
 | 序章参考案例 | 9 份完整提示词；图片资产在外部 |
 | 第一幕至第九幕 | 未开始 |
 | Demo 原页面截图 | 待补 |

@@ -8,20 +8,27 @@
 - 不用夸张反派、广告模特、动漫角色或舞台剧表演替代真实人物。
 - 没有参考图的角色，先生成标准形象，再进入剧情画面；不要在剧情图里临时发明第二套长相。
 
+## 定妆 Prompt 约定
+
+- 标记为「已确认」的定妆 Prompt 和对应参考图是项目标准；用它们重建定妆照，不用其他幕的临时出图替代。
+- 生成剧情画面时，引用固定人物 ID 和已确认参考图，沿用脸、年龄、发型、基础服装和气质；不要把定妆照的背景、机位或人像画幅带进剧情画面。
+- 参考图按[参考图清单](../assets/reference-manifest.csv)获取。标记为 `external` 的文件由项目所有者提供；没有拿到参考图时，用 Prompt 得到的形象只能作为候选，不能当作原角色母版。
+- 暂用参考和候选稿均不等于正式定妆。角色确认后，在这里登记完整 Prompt，并同步参考图 ID、文件名与人物表状态。
+
 ## 人物表
 
 | 人物 | ID | 视觉锚点 | 参考状态 |
 |---|---|---|---|
-| 林晓 | `LINXIAO` | 25 岁中国女性，在线教育创业公司创始人；自然精致的鹅蛋脸，清澈有神的眼睛，长而自然的黑发至胸前、中分微层次；炭灰休闲外衬衫、白色圆领 T 恤、卡其阔腿裤、白色休闲鞋、黑色手表、小银耳钉；温暖、聪明、踏实、真诚、安静坚定 | 完整设定板：`examples/characters/LINXIAO-standard.png`；生图首图：`examples/characters/LINXIAO-reference-portrait.png` |
-| 卷总 | `JUAN` | 中国男性，42–45 岁，教育培训行业连续创业者；长方脸，三七分短发，炭灰西装、黑衬衫、银表；客气但审视，不做礼貌微笑，不做夸张邪笑 | 仓内核心示例：`examples/characters/JUAN-standard.png`、`JUAN-signing-room.png` |
+| 林晓 | `LINXIAO` | 25 岁中国女性，在线教育创业公司创始人；自然精致的鹅蛋脸，清澈有神的眼睛，长而自然的黑发至胸前、中分微层次；炭灰休闲外衬衫、白色圆领 T 恤、卡其阔腿裤、白色休闲鞋、黑色手表、小银耳钉；温暖、聪明、踏实、真诚、安静坚定 | 定妆已确认；完整设定板：`examples/characters/LINXIAO-standard.png`；生图首图：`examples/characters/LINXIAO-reference-portrait.png` |
+| 卷总 | `JUAN` | 中国男性，42–45 岁，教育培训行业连续创业者；长方脸，三七分短发，炭灰西装、黑衬衫、银表；客气但审视，不做礼貌微笑，不做夸张邪笑 | `JUAN-standard.png` 暂用；照片年龄感偏大，未确认最终定妆 |
 | 盘盘 | `PANPAN` | 系统精灵；烟灰玻璃球体 + 土星环式薄平面黄铜刻度环，环内缘与球面相切、零厚度；两个横向胶囊形光孔眼睛，无嘴无四肢 | 示例待补（结构已定，见下文） |
 | 签单女王 | `ACE` | 约 42 岁中国女性，前 TOP 销售，剪裁利落的浅色或暖灰西装，发型干净，姿态自信；靠能力赢得尊重，不靠夸张强势 | 标准照待补 |
 | 暖宝 | `NUANBAO` | 销售 L3，亲和、稳重，擅长客情维护；真实、有生活感，不做甜妹或客服模板 | 标准照待补 |
 | 投流哥 | `TOULIU` | 市场 L3，务实、懂数字，关注单价、承接和现金；普通职业男性气质，不做技术宅刻板印象 | 标准照待补 |
 | 群主 | `QUNZHU` | 运营 L3，手机里有大量社群，观察细致；被低估但不卑微，重点是“留人”而非“卖课” | 标准照待补 |
 | 课代表 | `PRODUCT` | 产品 L2，冷静、理性，关注全公司降本和复利；低调专业，不做工程师漫画化 | 标准照待补 |
-| 饭局哥 | `BD` | 商务 L2，擅长关系和谈判，有人情味但不油腻；不做酒桌文化 caricature | 标准照待补 |
-| 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 标准照待补 |
+| 饭局哥 | `BD` | 商务 L2，约 38 岁；圆方脸、眼角有笑纹、微发福；浅暖灰卷袖棉衬衫、深蓝直筒裤；熟络但不油腻 | 定妆已确认；外部参考 `CHAR-BD-PORTRAIT` |
+| 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 已有候选，未确认正式定妆 |
 | 接盘侠 | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 标准照待补 |
 | 外援 | `WAIYUAN` | 销售 L3，来自卷王教育，熟悉卷总打法，能力被低估；不做反派化处理 | 标准照待补 |
 
@@ -49,7 +56,9 @@
 - 气质温暖、聪明、踏实、真诚、安静坚定；像真实创业中的普通人，不像广告 CEO 或时尚模特。
 - 默认表情：自然微笑、专注思考、认真工作、遇到挑战时的压力、取得进展后的松弛、学习中的好奇、坚定。
 
-### 标准提示词
+### 定妆 Prompt（已确认）
+
+人物参考用 `CHAR-LINXIAO-PORTRAIT`；完整设定板用 `CHAR-LINXIAO-STANDARD`，需要确认全身服装时补 `CHAR-LINXIAO-FULLBODY`。
 
 ```text
 LINXIAO, a 25-year-old young Chinese female founder, realistic cinematic portrait, ordinary but hardworking entrepreneur, approachable and resilient, natural refined oval face, clear expressive eyes, realistic fair skin texture, soft and gentle facial features, long natural black hair reaching chest length, slightly layered, center-parted with airy softness, consistent facial identity.
@@ -77,6 +86,18 @@ She represents growth, entrepreneurship, learning, and persistence — an ordina
 - 同一个人、同一张脸、同一基础服装体系。
 - 姿态更稳定，视线更愿意离开手机、看向团队和目标。
 - 不靠金色圣光、英雄站姿或豪华办公室表达重生。
+
+## 饭局哥（BD）
+
+商务 L2，负责教培公司的师资合作与谈判。约 38 岁，圆方脸、脸颊自然饱满、眼角有笑纹，短黑发自然侧梳，身形结实、稍有小肚子。固定穿浅暖灰棉衬衫，领口自然打开、袖子卷到肘下，搭配深蓝直筒裤和素皮带。表情是熟人之间轻微的闭嘴笑，不做油腻或夸张的酒桌形象。
+
+### 定妆 Prompt（已确认）
+
+人物参考 `CHAR-BD-PORTRAIT` 对应外部文件 `BD-fanjuge-portrait-v1.png`；2026-12-08 确认。定妆用竖幅 `4:5`；参考只锁定身份与服装，不能把定妆构图套进剧情页。
+
+```text
+Create one vertical 4:5 casting and wardrobe reference portrait for the fictional character 饭局哥 (BD), an approximately 38-year-old Chinese man who handles teacher partnerships for a small education company. He looks like the colleague who arranged the meeting, knows everybody's timetable, and tells you the practical details with understated humor. A rounded-square face with naturally full cheeks, a fairly broad jaw, subtle lines at the corners of the eyes, alert and warm eyes, and natural short black hair brushed loosely to the side, with a matte finish. Medium height implied, solid ordinary build and a slight belly visible in the way his shirt falls. Natural skin texture and a faint, friendly, closed-mouth smile, as if listening to someone he knows. Dress him in a light warm-gray cotton button-down shirt, collar comfortably open, sleeves rolled just below the elbows, softly creased, and dark navy straight-leg trousers with a plain belt. Have him stand comfortably with his arms relaxed, body turned only slightly and face toward camera. Frame from above the hair to mid-thigh so the face, sleeves, torso shape, and trouser color are all clear. Eye-level 60 mm portrait, understated contemporary Chinese drama realism, soft side daylight and gentle fill, a simple warm-neutral gray background, subtle fine film grain, natural midtones and muted color. One person in one image. Keep the expression unforced and the wardrobe workaday. No labels, text, logos, border, collage, visible props, bar setting, flashy jewelry, glamour styling, heavy retouching or exaggerated features.
+```
 
 ## 卷总
 
@@ -170,4 +191,4 @@ She represents growth, entrepreneurship, learning, and persistence — an ordina
 3. 固定发型、服装和道具；
 4. 两个世界的状态差异；
 5. 一张正面标准照和一张半身工作照；
-6. 写入本文件，再进入剧情画面。
+6. 确认后在本文件登记完整定妆 Prompt 和现行参考，更新[参考图清单](../assets/reference-manifest.csv)，再进入剧情画面。

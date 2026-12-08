@@ -4,6 +4,8 @@
 
 `examples/prologue/prompts/` 是参考案例，不是唯一模板。新的画面应复制 `templates/scene-prompt.md`，并遵守本契约。
 
+已定妆的角色以[人物视觉圣经](03-characters.md)的固定 ID、人物设定和参考图为准。定妆 Prompt 用于人物母版；场景 Prompt 复用身份锚点，镜头和世界风格仍按该页设计。
+
 ## 文件头
 
 ```yaml
