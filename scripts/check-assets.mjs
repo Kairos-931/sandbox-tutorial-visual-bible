@@ -107,7 +107,7 @@ for (const file of collectPromptFiles(path.join(root, 'examples'))) {
 
   const assetFile = frontMatter.match(/^asset_file:\s*(.+)$/m)?.[1]?.trim();
   if (assetFile) {
-    if (!assetFile.match(/^A(?:0\d|10)_[A-Z][A-Z0-9]*_P\d{2}_I\d{2}(?:_[A-Z][A-Z0-9]*)?_(?:ART|PAGE|DEMO|CMP|MASK|REF)_V\d{2}\.(?:png|jpg)$/)) {
+    if (!assetFile.match(/^A(?:0\d|10)_[1-9]\d*(?:_[A-Za-z0-9]+)*_V\d+\.(?:png|jpg)$/)) {
       errors.push(`${path.relative(root, file)}: invalid asset_file format -> ${assetFile}`);
     }
     if (assetFiles.has(assetFile)) {

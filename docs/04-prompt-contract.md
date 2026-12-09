@@ -11,7 +11,7 @@
 ```yaml
 ---
 id: A0-1-1
-asset_file: A00_MAIN_P01_I01_ART_V00.png
+asset_file: A00_1_art_V0.png
 title: 序章封面 · 被揉皱的 ¥1 收购合同
 act: prologue
 page: 1
@@ -31,7 +31,7 @@ references:
 字段含义：
 
 - `world`：`past`、`present` 或 `neutral`
-- `asset_file`：按[文件名与版本约定](08-file-naming-and-versioning.md)生成的稳定文件名；`id` 只作短图号
+- `asset_file`：按[文件名与版本约定](08-file-naming-and-versioning.md)生成的文件名，先写 `A{幕}_{页}`；`id` 只作短图号
 - `characters`：使用 `docs/03-characters.md` 的固定 ID
 - `status`：`planned`、`generated`、`review`、`approved`、`retired`
 - `image`：`EXTERNAL://` 开头表示图片不在仓库，只在外部资产库
@@ -96,4 +96,4 @@ Characters: ...
 - 同类工卡和岗位资料卡先读到人物与名字；有底注时，底注和上方正文共用左边线；
 - 分支结局的成图、叠字及展示文案只使用剧情名称，不出现作为结局标签的内部编号；
 - 文件名、catalog、prompt 和图片路径四处一致。
-- 新 prompt 的 `asset_file` 必须符合 `A{幕}_{场景}_P{页}_I{画面}[_{状态}]_{资产}_V{版本}.{扩展名}`。
+- 新 prompt 的 `asset_file` 必须以 `A{幕}_{页}` 开头，后接必要的画面、场景、状态、资产和版本后缀。
