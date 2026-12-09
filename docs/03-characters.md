@@ -24,10 +24,10 @@
 | 盘盘 | `PANPAN` | 系统精灵；烟灰玻璃球体 + 土星环式薄平面黄铜刻度环，环内缘与球面相切、零厚度；两个横向胶囊形光孔眼睛，无嘴无四肢 | 示例待补（结构已定，见下文） |
 | 签单女王 | `ACE` | 约 42 岁中国女性，前 TOP 销售，剪裁利落的浅色或暖灰西装，发型干净，姿态自信；靠能力赢得尊重，不靠夸张强势 | 标准照待补 |
 | 暖宝 | `NUANBAO` | 销售 L3，亲和、稳重，擅长客情维护；真实、有生活感，不做甜妹或客服模板 | 标准照待补 |
-| 投流哥 | `TOULIU` | 市场 L3，务实、懂数字，关注单价、承接和现金；普通职业男性气质，不做技术宅刻板印象 | 标准照待补 |
-| 群主 | `QUNZHU` | 运营 L3，手机里有大量社群，观察细致；被低估但不卑微，重点是“留人”而非“卖课” | 标准照待补 |
+| 投流哥 | `TOULIU` | 市场 L3，务实、懂数字，关注单价、承接和现金；普通职业男性气质，不做技术宅刻板印象 | 定妆已确认；仓内示例 `examples/characters/TOULIU-portrait-a5-v1.png` |
+| 群主 | `QUNZHU` | 运营 L3，手机里有大量社群，观察细致；被低估但不卑微，重点是“留人”而非“卖课” | 定妆已确认；仓内示例 `examples/characters/QUNZHU-portrait-a5-v1.png` |
 | 课代表 | `PRODUCT` | 产品 L2，冷静、理性，关注全公司降本和复利；低调专业，不做工程师漫画化 | 标准照待补 |
-| 饭局哥 | `BD` | 商务 L2，约 38 岁；圆方脸、眼角有笑纹、微发福；浅暖灰卷袖棉衬衫、深蓝直筒裤；熟络但不油腻 | 定妆已确认；外部参考 `CHAR-BD-PORTRAIT` |
+| 饭局哥 | `BD` | 商务 L2，约 38 岁；圆方脸、眼角有笑纹、微发福；浅暖灰卷袖棉衬衫、深蓝直筒裤；熟络但不油腻 | 定妆已确认；仓内示例 `examples/characters/BD-fanjuge-portrait-v1.png` |
 | 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 已有候选，未确认正式定妆 |
 | 接盘侠 | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 标准照待补 |
 | 外援 | `WAIYUAN` | 销售 L3，来自卷王教育，熟悉卷总打法，能力被低估；不做反派化处理 | 标准照待补 |
@@ -93,10 +93,34 @@ She represents growth, entrepreneurship, learning, and persistence — an ordina
 
 ### 定妆 Prompt（已确认）
 
-人物参考 `CHAR-BD-PORTRAIT` 对应外部文件 `BD-fanjuge-portrait-v1.png`；2026-12-08 确认。定妆用竖幅 `4:5`；参考只锁定身份与服装，不能把定妆构图套进剧情页。
+人物参考 `CHAR-BD-PORTRAIT` 对应仓内示例文件 `examples/characters/BD-fanjuge-portrait-v1.png`；2026-12-08 确认。定妆用竖幅 `4:5`；参考只锁定身份与服装，不能把定妆构图套进剧情页。
 
 ```text
 Create one vertical 4:5 casting and wardrobe reference portrait for the fictional character 饭局哥 (BD), an approximately 38-year-old Chinese man who handles teacher partnerships for a small education company. He looks like the colleague who arranged the meeting, knows everybody's timetable, and tells you the practical details with understated humor. A rounded-square face with naturally full cheeks, a fairly broad jaw, subtle lines at the corners of the eyes, alert and warm eyes, and natural short black hair brushed loosely to the side, with a matte finish. Medium height implied, solid ordinary build and a slight belly visible in the way his shirt falls. Natural skin texture and a faint, friendly, closed-mouth smile, as if listening to someone he knows. Dress him in a light warm-gray cotton button-down shirt, collar comfortably open, sleeves rolled just below the elbows, softly creased, and dark navy straight-leg trousers with a plain belt. Have him stand comfortably with his arms relaxed, body turned only slightly and face toward camera. Frame from above the hair to mid-thigh so the face, sleeves, torso shape, and trouser color are all clear. Eye-level 60 mm portrait, understated contemporary Chinese drama realism, soft side daylight and gentle fill, a simple warm-neutral gray background, subtle fine film grain, natural midtones and muted color. One person in one image. Keep the expression unforced and the wardrobe workaday. No labels, text, logos, border, collage, visible props, bar setting, flashy jewelry, glamour styling, heavy retouching or exaggerated features.
+```
+
+## 投流哥（TOULIU）
+
+市场 L3，负责投流、线索采购和成本判断。约 32 岁，身形偏瘦，日常的微收下颌，深色直眉，短黑发自然侧分，不剃寸头、不留胡须、不戴眼镜。固定穿深靛蓝棉质工作外衫，内搭灰蓝圆领 T 恤，配中炭灰长裤。表情是“账算完了、可以继续说”的克制直接，不做技术宅或夸张精明脸。
+
+### 定妆 Prompt（已确认）
+
+人物参考 `CHAR-TOULIU-PORTRAIT` 对应仓内示例文件 `examples/characters/TOULIU-portrait-a5-v1.png`。定妆用竖幅 `4:5`；参考只锁定身份与服装，不复制定妆构图。
+
+```text
+Use case: photorealistic-natural. Produce one vertical 4:5 casting photograph for TOULIU (投流哥), a fictional performance-marketing colleague at a small contemporary Chinese education startup. Chinese man about 32 years old; slim, an everyday slightly tapered jaw with distinctly straight dark eyebrows, alert eyes, short straight black hair in a practical neat side sweep, not a buzz cut, no beard or glasses. An unglamorous indigo-blue cotton work overshirt with flap-free front pockets over a dusty steel-blue crew-neck tee, medium charcoal trousers. Specific recognizability through the dark indigo outer layer, lean angular face and short tidy side-swept hair. He looks like a colleague who checks the arithmetic and has something useful to say: attentive, modest, dryly candid, mouth at rest, a little guarded but not anxious. Single almost frontal eye-level waist-up portrait, whole head plus room at the sides, softly angled shoulders, simple warm neutral studio wall, soft daylight from one side, subdued warm-gray 35mm cinematic grade, natural skin texture, understated ordinary work clothing and natural posture. One person. No props, logos, lettering, watermarks, archival borders, overtly nerdy styling, high fashion, glossy retouching or generated graphic design.
+```
+
+## 群主（QUNZHU）
+
+运营 L3，手里有大量家长群，擅长把没成交的客户留下来。约 36 岁，身形中等偏瘦，柔和的长鹅蛋脸、略方的下巴，眼睛略内双、观察力强，短黑发自然侧分带柔和刘海，不留胡须、不戴眼镜。固定穿灰橄榄色针织开衫，内搭米白圆领，配深灰长裤。表情安静、耐心，不做卑微客服或夸张老好人。
+
+### 定妆 Prompt（已确认）
+
+人物参考 `CHAR-QUNZHU-PORTRAIT` 对应仓内示例文件 `examples/characters/QUNZHU-portrait-a5-v1.png`。定妆用竖幅 `4:5`；参考只锁定身份与服装，不复制定妆构图。
+
+```text
+Use case: photorealistic-natural. One vertical 4:5 casting and wardrobe reference photograph for QUNZHU (群主), the fictional level-3 parent-community operator in a contemporary Chinese education startup. Identifiable as a quietly attentive real colleague, not a polished corporate actor. Chinese man, about 36, lean-to-medium everyday build; a softly long oval face with a gently squared chin, slightly hooded observant eyes, natural brows, and short black hair with a soft matte fringe brushed loosely to his left. Clean-shaven, no glasses. Give him a particular, repeatable look: muted olive-gray textured cotton knit cardigan with comfortably open neck over a plain oatmeal crew-neck shirt and dark slate trousers. He has a relaxed seated or standing posture and a settled, almost amused gaze, lips softly closed. He is calm because he is good at listening, not because he is idle. Three-quarter upper-body studio framing, entire hairline and shoulders in frame, eyes toward the camera without a staged smile, unobstructed face and both wardrobe layers. Plain warm-gray back wall, soft lateral window daylight, natural pores and fabric, fine restrained 35mm grain, contemporary Chinese film realism, true midtones, true skin. One person in one image. No props, logos, words, watermark, archival paper border, glamour lighting, retouching, caricature or conspicuous accessories.
 ```
 
 ## 卷总
