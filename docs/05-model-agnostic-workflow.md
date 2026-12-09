@@ -8,7 +8,7 @@
 
 ## 生成前
 
-1. 在 `docs/02-location-numbering.md` 确认画面编号。
+1. 在 `docs/02-location-numbering.md` 确认短图号，在 `docs/08-file-naming-and-versioning.md` 确认文件名、状态和版本。
 2. 在 `content/script-v0.8.md` 读该页的剧情、人物和数字。
 3. 在 `docs/01-visual-bible.md` 确认世界风格。
 4. 在 `docs/03-characters.md` 确认人物 IDs 和视觉锚点。
@@ -49,8 +49,8 @@
 2. 检查底图是否出现不该出现的可读文字。
 3. 检查旧照片边框是否只出现在原来的世界。
 4. 检查人物脸、手、合同、手机和关键道具。
-5. 保存到项目外部资产库；仓库只回写 prompt、catalog 和外部逻辑路径。
-6. 更新 catalog、图鉴或索引。
+5. 按[文件名与版本约定](08-file-naming-and-versioning.md)命名，保存到项目外部资产库；仓库只回写 prompt、catalog 和外部逻辑路径。
+6. 更新 catalog、图鉴或索引，并登记实际采用的版本。
 7. 在 prompt 文件中记录实际尺寸和模型能力限制。
 8. 运行 `node scripts/check-assets.mjs`。
 

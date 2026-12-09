@@ -1,5 +1,6 @@
 ---
 id: A0-0-0
+asset_file: A00_MAIN_P01_I01_ART_V00.png
 title: 在这里写画面标题
 act: prologue
 page: 0
@@ -26,6 +27,7 @@ references:
 ```text
 Use case: cinematic narrative still presented as a physical old photograph
 Asset ID: A0-0-0
+Asset file: A00_MAIN_P01_I01_ART_V00.png
 World: 原来的世界
 Scene: 在这里写场景
 Characters: 在这里写固定人物 ID

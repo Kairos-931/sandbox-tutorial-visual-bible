@@ -11,6 +11,7 @@
 ```yaml
 ---
 id: A0-1-1
+asset_file: A00_MAIN_P01_I01_ART_V00.png
 title: 序章封面 · 被揉皱的 ¥1 收购合同
 act: prologue
 page: 1
@@ -30,6 +31,7 @@ references:
 字段含义：
 
 - `world`：`past`、`present` 或 `neutral`
+- `asset_file`：按[文件名与版本约定](08-file-naming-and-versioning.md)生成的稳定文件名；`id` 只作短图号
 - `characters`：使用 `docs/03-characters.md` 的固定 ID
 - `status`：`planned`、`generated`、`review`、`approved`、`retired`
 - `image`：`EXTERNAL://` 开头表示图片不在仓库，只在外部资产库
@@ -41,6 +43,7 @@ references:
 ```text
 Use case: cinematic narrative still
 Asset ID: ...
+Asset file: ...
 World: ...
 Scene: ...
 Characters: ...
@@ -74,6 +77,8 @@ Characters: ...
 2. 世界风格参考；
 3. 道具或版式参考。
 
+同类工卡和岗位资料卡遵循[工卡与岗位资料卡](01-visual-bible.md#工卡与岗位资料卡)。在 `references` 中登记 `UI-PROFILE-A1-3-2` 作为版式参考，与人物定妆参考分开，明确不照抄样张的人物或文字。提示词写清半身像、姓名和右侧角标、教学正文、弱化且与正文左对齐的底注，以及哪些文字用于后期叠加、哪些交互留在页面。缺少样图时按文字规则制作，不另找旧档案模板替代。
+
 ## 生成要求
 
 - 横构图 `2:1`。
@@ -88,4 +93,7 @@ Characters: ...
 - 与同幕前后画面保持同一演员、同一空间和同一光线逻辑；
 - 旧照片边框只出现在原来的世界；
 - UI 文字清晰，不随旧照片做旧；
+- 同类工卡和岗位资料卡先读到人物与名字；有底注时，底注和上方正文共用左边线；
+- 分支结局的成图、叠字及展示文案只使用剧情名称，不出现作为结局标签的内部编号；
 - 文件名、catalog、prompt 和图片路径四处一致。
+- 新 prompt 的 `asset_file` 必须符合 `A{幕}_{场景}_P{页}_I{画面}[_{状态}]_{资产}_V{版本}.{扩展名}`。

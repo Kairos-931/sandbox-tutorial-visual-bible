@@ -22,6 +22,7 @@
 | 剧本 | 剧情、人物、台词和经营数字 | `content/script-v0.8.md` |
 | 视觉圣经 | 双世界、色彩、镜头、输出和禁则 | `docs/01-visual-bible.md` |
 | 编号规则 | 幕、页、镜头和人物固定 ID | `docs/02-location-numbering.md` |
+| 文件名与版本 | 场景组、页、画面、状态、资产和版本命名 | `docs/08-file-naming-and-versioning.md` |
 | 人物视觉 | 人物身份、固定锚点、已确认定妆 Prompt 和参考图 | [人物视觉圣经](docs/03-characters.md) |
 | 提示词契约 | 每个 prompt 文件必须包含什么 | `docs/04-prompt-contract.md` |
 | 跨模型流程 | 任意生图工具的生成和验收步骤 | `docs/05-model-agnostic-workflow.md` |
@@ -68,7 +69,7 @@ scripts/            资产校验脚本
 ## 如何用这个仓库生图
 
 1. 读 `docs/00-generation-contract.md`，先理解这是一套协议，不是素材包。
-2. 从 `docs/02-location-numbering.md` 找到画面编号。
+2. 从 `docs/02-location-numbering.md` 找到短图号，再到 `docs/08-file-naming-and-versioning.md` 确认落盘文件名。
 3. 读 `content/script-v0.8.md`，确认该页剧情和人物。
 4. 读 `docs/01-visual-bible.md` 和 `docs/03-characters.md`。
 5. 打开对应的 prompt 文件。
@@ -85,6 +86,7 @@ scripts/            资产校验脚本
 - 底图优先留白；金额、合同、通知、台词和经营数据由后期准确叠加。
 - 不让模型自由生成可读中文、金额、公司名或乱码。
 - 画面编号、prompt、catalog 和外部图片逻辑路径四处必须一致。
+- 新文件必须带场景组和版本；`V` 只表示迭代，不用来区分分成/买断等并行状态。
 
 ## 当前状态
 
@@ -92,6 +94,7 @@ scripts/            资产校验脚本
 |---|---|
 | 生成协议 | 已建立 |
 | 视觉圣经 | 已建立 |
+| 文件名与版本 | 已建立 |
 | 人物视觉约束 | 林晓、饭局哥定妆已确认；卷总参考暂用，其他角色待确认 |
 | 序章参考案例 | 9 份完整提示词；图片资产在外部 |
 | 第一幕至第九幕 | 未开始 |

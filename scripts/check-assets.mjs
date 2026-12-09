@@ -62,6 +62,7 @@ function findBinaryImages(dir) {
 
 const manifestIds = readManifestIds();
 const exampleImages = readExampleImages();
+const assetFiles = new Set();
 
 const catalogPath = path.join(root, 'examples', 'prologue', 'catalog.csv');
 const lines = fs.readFileSync(catalogPath, 'utf8').trim().split(/\r?\n/);
@@ -103,6 +104,17 @@ for (const file of collectPromptFiles(path.join(root, 'examples'))) {
 
   const id = frontMatter.match(/^id:\s*(.+)$/m)?.[1]?.trim();
   if (!id) errors.push(`${path.relative(root, file)}: missing id`);
+
+  const assetFile = frontMatter.match(/^asset_file:\s*(.+)$/m)?.[1]?.trim();
+  if (assetFile) {
+    if (!assetFile.match(/^A(?:0\d|10)_[A-Z][A-Z0-9]*_P\d{2}_I\d{2}(?:_[A-Z][A-Z0-9]*)?_(?:ART|PAGE|DEMO|CMP|MASK|REF)_V\d{2}\.(?:png|jpg)$/)) {
+      errors.push(`${path.relative(root, file)}: invalid asset_file format -> ${assetFile}`);
+    }
+    if (assetFiles.has(assetFile)) {
+      errors.push(`${path.relative(root, file)}: duplicate asset_file -> ${assetFile}`);
+    }
+    assetFiles.add(assetFile);
+  }
 
   const image = frontMatter.match(/^image:\s*(.+)$/m)?.[1]?.trim();
   if (image?.startsWith('EXAMPLE://')) {

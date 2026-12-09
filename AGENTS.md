@@ -28,10 +28,11 @@
 2. `content/script-v0.8.md`：剧情、人物、台词和经营数字。
 3. `docs/01-visual-bible.md`：双世界、色彩、镜头、输出和禁则。
 4. `docs/02-location-numbering.md`：画面编号、人物 ID 和沟通格式。
-5. `docs/03-characters.md`：人物视觉约束。
-6. `docs/04-prompt-contract.md`：prompt 文件必须包含什么。
-7. `docs/05-model-agnostic-workflow.md`：跨模型生成流程。
-8. `references/storyboard/`：历史分镜参考，只提供叙事和镜头，不提供 prompt 或视觉参数。
+5. `docs/08-file-naming-and-versioning.md`：文件名、场景组、状态和版本。
+6. `docs/03-characters.md`：人物视觉约束。
+7. `docs/04-prompt-contract.md`：prompt 文件必须包含什么。
+8. `docs/05-model-agnostic-workflow.md`：跨模型生成流程。
+9. `references/storyboard/`：历史分镜参考，只提供叙事和镜头，不提供 prompt 或视觉参数。
 
 发生冲突时，先修规则文档，再改图片或提示词，不反过来。
 
@@ -53,24 +54,30 @@
 - 现在的世界必须使用暖雾中色胶片，不使用旧照片边框。
 - 不换脸、不擅自改变年龄、发型和固定服装。
 - 底图不生成可读中文、金额、公司名或乱码。
+- 工卡展开面和同类岗位资料卡使用[投流哥 v6 版式](docs/01-visual-bible.md#工卡与岗位资料卡)；样张只锁定样式，人物用各自定妆照。
 - 人物动作服务叙事，不做夸张反派、广告模特或舞台剧表演。
 - 舞台画布 `2:1` 横构图；目标尺寸 `2560×1280`，实际输出尺寸如不同必须记录。
 - 实际舞台约 `1.94:1`；重要内容放在中心安全区，左上 `22%×10%` 留给世界线徽章，底部 `8%` 不放关键细节，左右各 `6%` 视为可裁切区。
 
-## 文件命名
+## 文件命名与版本
+
+短图号 `A{幕}-{页}-{画面}` 只用于口头、文档和团队沟通；真正落盘的文件名必须按[文件名与版本约定](docs/08-file-naming-and-versioning.md)执行：
 
 ```text
-A{幕}-{页}-{镜头}-{内容}.png
+A{幕}_{场景}_P{页}_I{画面}[_{状态}]_{资产}_V{版本}.{扩展名}
 ```
 
 例如：
 
 ```text
-A0-1-1-old-photograph.png
-A0-8-1-old-photograph-sky-crack.png
+A01_MAIN_P01_I01_ART_V00.png
+A08_MAIN_P04_I01_CLOSED_PAGE_V00.png
+A08_END_P01_I01_PAGE_V00.png
 ```
 
-同一个编号不能对应两个不同页面。
+- 同一页有多个独立画面时递增 `I`；分成/买断、点开前后等并行剧情状态用状态词；同一画面重做才递增 `V`。
+- 不覆盖旧版本；`V00`、`V01` 依次保留。
+- 现有 `A0-1-1`、`A8-12-1` 这类旧文件名保留，不批量改名；新文件从本约定生效。
 
 ## 验证
 

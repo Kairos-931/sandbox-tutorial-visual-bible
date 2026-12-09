@@ -19,6 +19,7 @@
 - [ ] Reference stack 顺序完整。
 - [ ] 全量图片未提交到仓库；少量 `EXAMPLE://` 示例已审批并记录。
 - [ ] catalog 与图片、prompt 路径一致。
+- [ ] 新文件的 `asset_file` 符合[文件名与版本约定](08-file-naming-and-versioning.md)，状态和版本没有混用。
 - [ ] `node scripts/check-assets.mjs` 通过。
 - [ ] 实际输出尺寸和是否达到 2 倍图已记录。
 

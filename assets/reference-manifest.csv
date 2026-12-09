@@ -1,6 +1,7 @@
 ref_id,file_name,role,availability,description
 STYLE-PAST-OLDPHOTO,past-world-old-photo.png,style,external,原来的世界旧照片实物基准；相纸边框、折角、褶痕和褪色冷灰
 STYLE-PRESENT-WARMFILM,present-world-warm-film.png,style,external,现在的世界暖雾中色胶片基准；无旧照片边框
+UI-PROFILE-A1-3-2,A1-3-2-touliu-profile-review-v6.png,ui-layout,external,工卡和岗位资料卡版式母版；左侧大半身像和右侧姓名与角标；正文与弱化底注共用左边线；仅参考版式和色调
 CHAR-LINXIAO-STANDARD,LINXIAO-standard.png,character,example-in-repo,林晓唯一主角母版；25岁中国女性创始人；长黑发中分、炭灰休闲外衬衫、白T恤、卡其阔腿裤、白鞋、黑表、小银耳钉
 CHAR-LINXIAO-PORTRAIT,LINXIAO-reference-portrait.png,character-reference,example-in-repo,林晓单人半身参考；从角色设定板提取的干净人像，用于生图首张人物参考
 CHAR-LINXIAO-FULLBODY,LINXIAO-fullbody.png,character-reference,example-in-repo,林晓干净全身参考；用于服装、鞋和整体身形一致性

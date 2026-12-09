@@ -157,7 +157,7 @@ Wide 2:1 cinematic still outside a small Chinese education company glass door at
 
 **作用**：失败之后，穿越入口安静地出现。
 
-**画面**：夜晚写字楼天台，水泥围栏、旧通风设备、远处城市灯。林晓在左下，背对镜头，身形小。天空中央偏右有一道细长竖直裂缝，像纸被撕开，边缘略卷曲，内部冷白过曝。还没有粒子，没有怪物。
+**画面**：夜晚写字楼天台，水泥围栏、旧通风设备、远处城市灯。林晓在左下，背对镜头，身形小。天空中央偏右，两侧云层在一道窄长的裂隙旁微微错开。冷白光从深处透出，照亮缝里的薄雾与云缘，两端淡入夜空。旧相纸的折痕和磨损留在画面边缘，空中的裂隙避免纸边、纤维和闪电分叉。
 
 **构图**：24mm 广角低机位，裂缝主导上方，人物在下方形成尺度对照；左上留给世界线徽章。
 
@@ -166,7 +166,7 @@ Wide 2:1 cinematic still outside a small Chinese education company glass door at
 **Prompt**
 
 ```text
-Wide 2:1 cinematic still on a city rooftop at night. LINXIAO, a 25-year-old Chinese female founder with long center-parted black hair and a charcoal-gray casual overshirt, stands small at the lower-left, back to camera, looking up at a thin vertical tear in the sky. The tear looks like paper ripped open, with a slightly curled, fibrous edge and cold white light leaking through, not a magic portal. Rooftop water tanks, concrete parapet, distant city lights. The tear is the brightest element but the frame stays dark, quiet and realistic. 24mm wide angle, low camera, character used for scale. Old-world cold gray-blue, no neon, no sci-fi city, no monsters, no text, no logos, no UI. Keep the top-left badge area clear.
+Wide 2:1 cinematic still on a city rooftop at night. LINXIAO, a 25-year-old Chinese female founder with long center-parted black hair and a charcoal-gray casual overshirt, stands small at the lower left, back to camera, looking up. Slightly right of center, two layers of blue-gray clouds offset around one narrow vertical spatial fissure. Receding mist inside the gap carries soft blue-white light. The ends of the gap taper into the sky, well above the skyline. Keep its edges atmospheric and translucent, with no curled flaps, fibers, branching lightning, sparks or circular portal. Rooftop water tanks, concrete parapet and distant city lights in quiet nighttime exposure. 24mm wide angle, low camera. Old-world faded cool gray-blue, with worn photo paper and corner folds on the outer frame. Keep the top-left badge area clear. No text, UI or watermark.
 ```
 
 ### 09 · 被裂缝吸走 `pull`
@@ -263,7 +263,7 @@ Wide 2:1 cinematic still inside an empty newly rented office in the present worl
 | 03 `origin` | `examples/prologue/keyframes-v2/A0-3-1-origin.png` | 锁定女性林晓、旧照片边框、右侧银行通知留白 |
 | 04 `rivalAds` | `examples/prologue/keyframes-v2/A0-4-1-rival-ads.png` | 夜间办公室，手机屏幕留白给信息流 |
 | 07 `moment0` | `examples/prologue/keyframes-v2/A0-7-1-moment0.png` | 摘牌与工人离场，右侧留朋友圈卡片区 |
-| 08 `crack` | `examples/prologue/keyframes-v2/A0-8-1-crack.png` | 锁定天台尺度、裂缝质感和顶部徽章留白 |
+| 08 `crack` | `examples/prologue/keyframes-v2/A0-8-1-crack.png` | 历史构图参考。裂缝造型以第 08 页新描述为准 |
 | 09 `pull` | `examples/prologue/keyframes-v2/A0-9-1-pull.png` | 被光门强行拉起，人物惊恐而非升华 |
 | 11 `rebirth` | `examples/prologue/keyframes-v2/A0-11-1-rebirth.png` | 出租屋醒来，右上留给盘盘 |
 | 13 `newco` | `examples/prologue/keyframes-v2/A0-13-1-newco.png` | 空办公室，作为结尾钩子的可复用底图 |
