@@ -20,6 +20,8 @@
 | `BD-fanjuge-portrait-v1.png` | 饭局哥 | 商务 L2 定妆与服装参考 | 定妆已确认（2026-12-08），竖幅 4:5 |
 | `TOULIU-portrait-a5-v1.png` | 投流哥 | 市场 L3 定妆与服装参考 | 定妆已确认，竖幅 4:5 |
 | `QUNZHU-portrait-a5-v1.png` | 群主 | 运营 L3 定妆与服装参考 | 定妆已确认，竖幅 4:5 |
+| `TEACHER_LIN-portrait-v1.png` | 林教头 | B 级老师定妆与服装参考 | 定妆已确认，竖幅 4:5 |
+| `JIEPAN-portrait-v1.png` | 兜底哥 | 销售 L1 定妆与服装参考 | 定妆已确认，竖幅 4:5 |
 
 ## 注意
 

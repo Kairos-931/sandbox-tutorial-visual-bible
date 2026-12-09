@@ -28,8 +28,8 @@
 | 群主 | `QUNZHU` | 运营 L3，手机里有大量社群，观察细致；被低估但不卑微，重点是“留人”而非“卖课” | 定妆已确认；仓内示例 `examples/characters/QUNZHU-portrait-a5-v1.png` |
 | 课代表 | `PRODUCT` | 产品 L2，冷静、理性，关注全公司降本和复利；低调专业，不做工程师漫画化 | 标准照待补 |
 | 饭局哥 | `BD` | 商务 L2，约 38 岁；圆方脸、眼角有笑纹、微发福；浅暖灰卷袖棉衬衫、深蓝直筒裤；熟络但不油腻 | 定妆已确认；仓内示例 `examples/characters/BD-fanjuge-portrait-v1.png` |
-| 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 已有候选，未确认正式定妆 |
-| 接盘侠 | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 标准照待补 |
+| 林教头 | `TEACHER_LIN` | B 级老师，重视课程价值与尊重，有自己的教育立场；有分量但不老派说教 | 定妆已确认；仓内示例 `examples/characters/TEACHER_LIN-portrait-v1.png` |
+| 兜底哥（旧称接盘侠） | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 定妆已确认；仓内示例 `examples/characters/JIEPAN-portrait-v1.png` |
 | 外援 | `WAIYUAN` | 销售 L3，来自卷王教育，熟悉卷总打法，能力被低估；不做反派化处理 | 标准照待补 |
 
 ## 林晓（LINXIAO）
@@ -121,6 +121,30 @@ Use case: photorealistic-natural. Produce one vertical 4:5 casting photograph fo
 
 ```text
 Use case: photorealistic-natural. One vertical 4:5 casting and wardrobe reference photograph for QUNZHU (群主), the fictional level-3 parent-community operator in a contemporary Chinese education startup. Identifiable as a quietly attentive real colleague, not a polished corporate actor. Chinese man, about 36, lean-to-medium everyday build; a softly long oval face with a gently squared chin, slightly hooded observant eyes, natural brows, and short black hair with a soft matte fringe brushed loosely to his left. Clean-shaven, no glasses. Give him a particular, repeatable look: muted olive-gray textured cotton knit cardigan with comfortably open neck over a plain oatmeal crew-neck shirt and dark slate trousers. He has a relaxed seated or standing posture and a settled, almost amused gaze, lips softly closed. He is calm because he is good at listening, not because he is idle. Three-quarter upper-body studio framing, entire hairline and shoulders in frame, eyes toward the camera without a staged smile, unobstructed face and both wardrobe layers. Plain warm-gray back wall, soft lateral window daylight, natural pores and fabric, fine restrained 35mm grain, contemporary Chinese film realism, true midtones, true skin. One person in one image. No props, logos, words, watermark, archival paper border, glamour lighting, retouching, caricature or conspicuous accessories.
+```
+
+## 林教头（TEACHER_LIN）
+
+B 级老师，教少儿编程和数学思维，重视课程价值与尊重，有自己的教育立场。约 46 岁，微方的鹅蛋脸，眼神稳定温和，短黑发整洁、鬓角有少量灰，自然肤色，身形偏瘦但结实。固定穿深灰蓝翻领休闲外套，内搭浅灰圆领针织，干净、克制、有分量，不做老派说教或夸张严师。
+
+### 定妆 Prompt（已确认）
+
+人物参考 `CHAR-TEACHER-LIN-PORTRAIT` 对应仓内示例文件 `examples/characters/TEACHER_LIN-portrait-v1.png`。定妆用竖幅 `4:5`；参考只锁定身份与服装，不复制定妆构图。
+
+```text
+Create one vertical 4:5 casting reference for the fictional character 林教头 (TEACHER_LIN), an approximately 46-year-old Chinese male teacher who teaches children's coding and mathematical thinking. He has the presence of someone who cares about his work and expects a serious agreement. Natural slightly angular oval face, clear steady eyes with a little quiet warmth, short neat black hair with subtle gray at the temples, natural skin texture, clean shaven and a lean-to-average build. His expression is composed, alert and mildly approachable, mouth at rest, with dignity and an independent point of view. Dress him in a practical dark slate-blue casual jacket with a simple fold collar and unobtrusive buttons over a plain light gray crew-neck knit top. Show his hair, face and upper torso clearly in a single waist-up portrait, almost frontal with a slight turn through the shoulders, relaxed stance. Soft lateral daylight, neutral pale gray studio background, subdued warm-gray midtones, natural pigmentation, realistic contemporary Chinese cinema still, fine film grain, 60–75 mm eye-level portrait. Natural materials and unforced posture. No writing, glyphs, teaching props, eyewear, jewelry, badges, branding, paper borders, collage, power pose or heavy retouching.
+```
+
+## 兜底哥（JIEPAN，旧称接盘侠）
+
+销售 L1，专接别人不要的客户，务实、不挑活，有能力但不做可怜或滑稽角色。约 31 岁，方圆脸、下巴略收，眉骨自然、眼神稳定，短黑发略偏分、两侧修短，不留胡须、不戴眼镜。固定穿浅水洗蓝工作外衫，袖子卷到前臂，内搭陶土灰圆领，配深色长裤和极简深色表带。表情平静、可靠，不做销售海报式笑容。
+
+### 定妆 Prompt（已确认）
+
+人物参考 `CHAR-JIEPAN-PORTRAIT` 对应仓内示例文件 `examples/characters/JIEPAN-portrait-v1.png`。定妆用竖幅 `4:5`；参考只锁定身份与服装，不复制定妆构图。
+
+```text
+Use case: photorealistic-natural. One 4:5 vertical casting reference named JIEPAN, the fictional young Chinese education sales colleague called 兜底哥, about 31 years old. Contemporary Chinese realism, likable without trying to perform cheerfulness: a square-oval face that tapers at the chin, a softly appreciable nose bridge, small smile lines near steady bright eyes, lean-to-average build, natural warm midtone skin, short slightly wavy black hair with a slightly off-center part and the low sides neatly trimmed, no glasses or facial hair. Wardrobe stays recognizable: light washed slate-blue cotton work overshirt, rolled forearms over a plain clay-taupe crewneck, simple dark stone trousers, one very plain dark miniature canvas watch strap. Unforced direct gaze and calm attentive posture, mouth naturally neutral with a very slight friendly expression; not a sales poster, not a clown, not listless. Waist-up at eye level, slightly turned shoulders, soft neutral morning light from the left on a simple gray-beige wall, medium fine grain, realistic body and fabric texture, not airbrushed. Only one person; no words, badges, watermark, product, logos, borders or gestures.
 ```
 
 ## 卷总

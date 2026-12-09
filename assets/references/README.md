@@ -21,5 +21,7 @@
 - `CHAR-BD-PORTRAIT`（饭局哥已确认定妆，仓内示例）
 - `CHAR-TOULIU-PORTRAIT`（投流哥定妆，仓内示例）
 - `CHAR-QUNZHU-PORTRAIT`（群主定妆，仓内示例）
+- `CHAR-TEACHER-LIN-PORTRAIT`（林教头定妆，仓内示例）
+- `CHAR-JIEPAN-PORTRAIT`（兜底哥定妆，仓内示例）
 
 其他人物标准照待补。新增人物先更新 `docs/03-characters.md` 和 `assets/reference-manifest.csv`，再把图片放到外部资产库，不要把图片提交到本仓库。
