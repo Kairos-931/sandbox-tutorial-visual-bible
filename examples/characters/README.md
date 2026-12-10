@@ -26,6 +26,7 @@
 ## 注意
 
 - 不要因为示例里有某个构图，就在其他页面复制同一构图。
+- 人物形象和定妆按 `CH_{角色ID}[_{视角}]_V{版本}.png` 命名，不带幕号和页号；本目录现有文件是旧名，保留不改。约定见[文件名与版本约定](../../docs/08-file-naming-and-versioning.md#5-人物资产ch_)。
 - 林晓以 `LINXIAO-standard.png` 为唯一母版；旧 `LINXIAO-example.png` 是男性旧版，不得再引用。
 - 生图时优先附加 `LINXIAO-reference-portrait.png`，再附加 `LINXIAO-standard.png` 查看完整规格；不要把设定板上的文字和排版学进画面。
 - 其他角色在没有标准照之前，不要靠单张剧情图临时确定长相。

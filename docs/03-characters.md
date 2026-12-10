@@ -32,6 +32,31 @@
 | 兜底哥（旧称接盘侠） | `JIEPAN` | 销售 L1，专接别人不要的客户，务实、不挑活；有能力，不做可怜或滑稽角色 | 定妆已确认；仓内示例 `examples/characters/JIEPAN-portrait-v1.png` |
 | 外援 | `WAIYUAN` | 销售 L3，来自卷王教育，熟悉卷总打法，能力被低估；不做反派化处理 | 标准照待补 |
 
+## 人物资产文件名
+
+人物形象和定妆单独成一套命名，不挂在任何幕、页上，规则见[文件名与版本约定](08-file-naming-and-versioning.md#5-人物资产ch_)：
+
+```text
+CH_{角色ID}[_{视角}]_V{版本}.{扩展名}
+```
+
+一个人物有多张参考时用视角区分，例如 `CH_LINXIAO_HEAD_V0.png`、`CH_LINXIAO_FULL_V0.png`。下表「当前文件」是仓库现有的旧名，按旧文件规则保留、不批量改名；新建时按「约定文件名」。
+
+| 人物 | ID | 约定文件名 | 当前文件 |
+| --- | --- | --- | --- |
+| 林晓 | `LINXIAO` | `CH_LINXIAO_V0.png` | `LINXIAO-standard.png`、`LINXIAO-reference-portrait.png`、`LINXIAO-fullbody.png` |
+| 卷总 | `JUAN` | `CH_JUAN_V0.png` | `JUAN-standard.png` |
+| 盘盘 | `PANPAN` | `CH_PANPAN_V0.png` | 待补 |
+| 签单女王 | `ACE` | `CH_ACE_V0.png` | 待补 |
+| 暖宝 | `NUANBAO` | `CH_NUANBAO_V0.png` | 待补 |
+| 投流哥 | `TOULIU` | `CH_TOULIU_V0.png` | `TOULIU-portrait-a5-v1.png` |
+| 群主 | `QUNZHU` | `CH_QUNZHU_V0.png` | `QUNZHU-portrait-a5-v1.png` |
+| 课代表 | `PRODUCT` | `CH_PRODUCT_V0.png` | 待补 |
+| 饭局哥 | `BD` | `CH_BD_V0.png` | `BD-fanjuge-portrait-v1.png` |
+| 林教头 | `TEACHER_LIN` | `CH_TEACHER_LIN_V0.png` | `TEACHER_LIN-portrait-v1.png` |
+| 兜底哥 | `JIEPAN` | `CH_JIEPAN_V0.png` | `JIEPAN-portrait-v1.png` |
+| 外援 | `WAIYUAN` | `CH_WAIYUAN_V0.png` | 待补 |
+
 ## 林晓（LINXIAO）
 
 ### 唯一标准
